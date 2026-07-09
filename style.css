@@ -1,0 +1,48 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Montagu Slab", sans-serif;
+    line-height: 1.6;
+    background: #05b1ef;
+    background: linear-gradient(90deg, rgb(3, 174, 242) 24%, rgb(7, 240, 104) 100%);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 20px 0;
+}
+
+/* Navigation Links */
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+}
